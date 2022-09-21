@@ -1,1 +1,1 @@
-To do
+Ik heb de opdracht gekregen een visite kaartje te maken. Het visite kaartje moet informatie over mij 
