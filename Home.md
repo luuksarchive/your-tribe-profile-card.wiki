@@ -14,7 +14,8 @@ De opdracht is om een visite kaartje te maken voor mezelf. Ik heb nagedacht over
 
 ## Ontwerpen
 Als ontwerp had ik bedacht iets met de thema poker. Ik wil een pokertafel maken met 5 kaartjes die iets over mij zeggen. Ik heb verschillende ontwerpen getekend en uiteindelijk de keuze gemaakt om een header met mijn naam te hebben. Daaronder mijn foto en daaronder de pokertafel te doen.
-?? Foto van ontwerp
+
+![unnamed](https://user-images.githubusercontent.com/47314813/189300504-d974913b-e219-4a16-a9ea-5319055b5a29.jpg)
 
 ## Bouwen
 Ik begin met HTML. Ik bouw een standaard layout met een flexbox. Daarmee heeft mijn content altijd een height en zal de content niet zo snel buiten het scherm stretchen. Ik pas voor de site een dark theme toe, omdat dat fijner voor de ogen is. De kaarten liggen op een pokertafel en die kun je flippen om de stukjes tekst over mij te zien.
