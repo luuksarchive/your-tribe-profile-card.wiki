@@ -21,6 +21,8 @@ Ik begin met HTML. Ik bouw een standaard layout met een flexbox. Daarmee heeft m
 
 ## Integreren
 De voorlopige versie van de site is af. Ik push het in de main. Via GitHub Actions wordt de main branch automatisch online gezet.
+![image](https://user-images.githubusercontent.com/47314813/191838125-e9a8eabb-3235-4345-9078-7688d06c0fba.png)
+
 
 ## Testen
 Ik heb de website doorgelopen en de kaartjes geklikt. Als je klikt draait het kaartje om en is de tekst zichtbaar. De website werkt niet zo goed op mobiel.
