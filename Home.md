@@ -26,3 +26,4 @@ De voorlopige versie van de site is af. Ik push het in de main. Via GitHub Actio
 
 ## Testen
 Ik heb de website doorgelopen en de kaartjes geklikt. Als je klikt draait het kaartje om en is de tekst zichtbaar. De website werkt niet zo goed op mobiel.
+![image](https://user-images.githubusercontent.com/47314813/191838261-cfad5196-b654-44dc-844f-45201082676a.png)
