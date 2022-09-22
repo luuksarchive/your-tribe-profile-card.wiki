@@ -1,4 +1,4 @@
-# Voorwoord
+## Voorwoord
 
 Welkom op de GitHub van mijn visitekaartje.
 
