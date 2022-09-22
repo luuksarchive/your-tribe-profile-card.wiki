@@ -2,6 +2,8 @@
 
 Welkom op de GitHub van mijn visitekaartje.
 
+## Inhoud
+
 1. Analyseren
 2. Ontwerpen
 3. Bouwen
